@@ -1,0 +1,37 @@
+CMakeFiles/psp_player.dir/src/ui_play.c.obj: \
+ /Users/ritwickmalhotra/Desktop/psp/psp_player/src/ui_play.c \
+ /Users/ritwickmalhotra/Desktop/psp/psp_player/include/ui.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/psptypes.h \
+ /Users/ritwickmalhotra/pspdev2/lib/gcc/psp/15.1.1/include/stdint.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/stdint.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/machine/_default_types.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/features.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/_newlib_version.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_intsup.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_stdint.h \
+ /Users/ritwickmalhotra/Desktop/psp/psp_player/include/ui_play.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/stdio.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/_ansi.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/newlib.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/config.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/machine/ieeefp.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/cdefs.h \
+ /Users/ritwickmalhotra/pspdev2/lib/gcc/psp/15.1.1/include/stddef.h \
+ /Users/ritwickmalhotra/pspdev2/lib/gcc/psp/15.1.1/include/stdarg.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/reent.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/_ansi.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_types.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/machine/_types.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/lock.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/stdio.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/string.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_locale.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/strings.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/string.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspiofilemgr.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspkerneltypes.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspiofilemgr_fcntl.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspiofilemgr_stat.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspiofilemgr_dirent.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspiofilemgr_devctl.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspjpeg.h

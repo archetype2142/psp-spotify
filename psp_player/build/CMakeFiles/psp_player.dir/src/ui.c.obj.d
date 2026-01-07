@@ -1,0 +1,37 @@
+CMakeFiles/psp_player.dir/src/ui.c.obj: \
+ /Users/ritwickmalhotra/Desktop/psp/psp_player/src/ui.c \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspgu.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/psptypes.h \
+ /Users/ritwickmalhotra/pspdev2/lib/gcc/psp/15.1.1/include/stdint.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/stdint.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/machine/_default_types.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/features.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/_newlib_version.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_intsup.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_stdint.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspge.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspgum.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspdisplay.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/string.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/_ansi.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/newlib.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/config.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/machine/ieeefp.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/reent.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/_ansi.h \
+ /Users/ritwickmalhotra/pspdev2/lib/gcc/psp/15.1.1/include/stddef.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/cdefs.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_types.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/machine/_types.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/lock.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/_locale.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/strings.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/string.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/stdio.h \
+ /Users/ritwickmalhotra/pspdev2/lib/gcc/psp/15.1.1/include/stdarg.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/sys/stdio.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspdebug.h \
+ /Users/ritwickmalhotra/pspdev2/psp/sdk/include/pspmoduleinfo.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/intraFont.h \
+ /Users/ritwickmalhotra/pspdev2/psp/include/libccc.h \
+ /Users/ritwickmalhotra/Desktop/psp/psp_player/include/ui.h
